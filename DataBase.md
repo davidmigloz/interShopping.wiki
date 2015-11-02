@@ -1,6 +1,5 @@
 **Table 1: shopping-list**
-
-list-id (PK)
+* list-id (PK)
 * date
 * supermarket
 * total-price
