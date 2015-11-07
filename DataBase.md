@@ -7,7 +7,7 @@
 **Table 2: items**
 * item_id (PK)
 * name
-* tranlation
+* translation
 
 **Table 3: list-itiem**
 * listItem_id (PK)
