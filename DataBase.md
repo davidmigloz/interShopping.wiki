@@ -1,17 +1,17 @@
 **Table 1: shopping-list**
-* list-id (PK)
+* list_id (PK)
 * date
 * supermarket
-* total-price
+* total_price
 
 **Table 2: items**
-* item-id (PK)
+* item_id (PK)
 * name
 * tranlation
 
 **Table 3: list-itiem**
-* list-item-id (PK)
-* list-id (FK)
-* item-id (FK)
+* listItem_id (PK)
+* list_id (FK)
+* item_id (FK)
 * price
-* price-type
+* priceType
